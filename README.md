@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <h2 align="center">
 <hr>
-🚀 Autoscript SSH XRAY Websocket Multiport By Vinstechmy (FREE!)🚀
+🚀 Autoscript SSH XRAY Websocket Multiport By REGAR STORE (FREE!)🚀
 <h2><hr>
   
 <h2 align="center"> ♦️Supported Linux Distribution♦️</h2>
@@ -14,7 +14,7 @@
  AUTOSCRIPT WEBSOCKET MULTIPORT INI SESUAI UNTUK TRICK MERAH - KUNING - BIRU (MALAYSIA) <br>
  <br>
  1. LINK CONFIG SIAP GENERATE UNTUK TELCO MERAH - KUNING - BIRU (MALAYSIA) <br>
- 2. JIKA TERDAPAT SEBARANG BUG / GLITCH BOLEH LAPORKAN PADA SAYA DI TELEGRAM : @Vinstechmy <br>
+ 2. Jika ada bug, harap laporkan ke Telegram: t.me/regar_stores atau Whatsapp: 0822-7494-2599 <br>
  <br>
  
  SILA PASTIKAN SETTING DOMAIN DI CLOUDFLARE ANDA SEPERTI DIBAWAH (SSL/TLS SETTINGS) <br>
@@ -58,7 +58,7 @@
 ♦️ Installation Link<br>
 
   ```html
-sysctl -w net.ipv6.conf.all.disable_ipv6=1 && sysctl -w net.ipv6.conf.default.disable_ipv6=1 && apt update && apt install -y bzip2 gzip coreutils screen curl && wget https://raw.githubusercontent.com/vinstechmy/SSH-XRAY-Websocket-Multiport/main/V1/setup-lite.sh && chmod +x setup-lite.sh && ./setup-lite.sh
+sysctl -w net.ipv6.conf.all.disable_ipv6=1 && sysctl -w net.ipv6.conf.default.disable_ipv6=1 && apt update && apt install -y bzip2 gzip coreutils screen curl && wget https://raw.githubusercontent.com/regarstore/SSH-XRAY-Websocket-Multiport/main/V1/setup-lite.sh && chmod +x setup-lite.sh && ./setup-lite.sh
   ```
 
 </b>
